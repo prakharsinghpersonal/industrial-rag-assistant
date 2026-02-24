@@ -1,0 +1,5 @@
+tensorflow
+langchain
+neo4j
+chromadb
+sentence-transformers
